@@ -1,0 +1,128 @@
+.notifications-container {
+  width: 100%;
+}
+
+.notifications-container h2 {
+  color: #111827;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+/* =========================
+   Message
+========================= */
+
+.notification-message {
+  background: #fef2f2;
+  color: #991b1b;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* =========================
+   Notification List
+========================= */
+
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.notification-card {
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+}
+
+.notification-card.unread {
+  border-left: 4px solid #1f2937;
+}
+
+.notification-card.read {
+  opacity: 0.85;
+}
+
+/* =========================
+   Header
+========================= */
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.notification-header h3 {
+  color: #111827;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* =========================
+   Status
+========================= */
+
+.notification-status {
+  background: #e5e7eb;
+  color: #374151;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================
+   Text
+========================= */
+
+.notification-message-text {
+  color: #4b5563;
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+
+/* =========================
+   Button
+========================= */
+
+.notification-card button {
+  background: #1f2937;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.notification-card button:hover {
+  background: #111827;
+}
+
+/* =========================
+   Empty State
+========================= */
+
+.no-notifications {
+  color: #6b7280;
+  padding: 10px 0;
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 600px) {
+  .notification-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .notification-card button {
+    width: 100%;
+  }
+}

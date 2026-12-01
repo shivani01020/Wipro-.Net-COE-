@@ -1,0 +1,198 @@
+.events-container {
+  width: 100%;
+}
+
+.events-container h2 {
+  color: #111827;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+/* =========================
+   Message
+========================= */
+
+.events-message {
+  background: #ecfdf5;
+  color: #065f46;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 22px;
+  font-weight: 600;
+}
+
+/* =========================
+   Events Grid
+========================= */
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+/* =========================
+   Event Card
+========================= */
+
+.event-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.event-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.event-card h3 {
+  color: #111827;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.event-description {
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   Status
+========================= */
+
+.event-status {
+  background: #f3f4f6;
+  color: #374151;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* =========================
+   Details
+========================= */
+
+.event-details {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+  margin-bottom: 20px;
+}
+
+.event-details p {
+  margin: 9px 0;
+  color: #4b5563;
+}
+
+.event-details strong {
+  color: #1f2937;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.event-card button {
+  background: #1f2937;
+  color: #ffffff;
+  margin: 5px 6px 5px 0;
+}
+
+.event-card button:hover {
+  background: #111827;
+}
+
+.event-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* =========================
+   Edit Event
+========================= */
+
+.edit-event-box {
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 28px;
+}
+
+.edit-event-box h2 {
+  margin-bottom: 18px;
+}
+
+.edit-event-box input,
+.edit-event-box textarea {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.edit-event-box textarea {
+  min-height: 100px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.edit-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.secondary-button {
+  background: #6b7280 !important;
+}
+
+.secondary-button:hover {
+  background: #4b5563 !important;
+}
+
+/* =========================
+   Empty State
+========================= */
+
+.no-events {
+  color: #6b7280;
+  padding: 20px 0;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 800px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .event-card {
+    padding: 20px;
+  }
+
+  .event-card-header {
+    flex-direction: column;
+  }
+
+  .event-actions {
+    flex-direction: column;
+  }
+
+  .event-actions button {
+    width: 100%;
+  }
+}

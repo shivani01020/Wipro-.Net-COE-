@@ -1,0 +1,155 @@
+.manage-bookings-container {
+  width: 100%;
+}
+
+.manage-bookings-container h2 {
+  color: #111827;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* =========================
+   Event Selector
+========================= */
+
+.booking-selector {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin-bottom: 24px;
+}
+
+.booking-selector label {
+  color: #1f2937;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.booking-selector select {
+  width: 100%;
+}
+
+/* =========================
+   Message
+========================= */
+
+.booking-message {
+  background: #ecfdf5;
+  color: #065f46;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 22px;
+  font-weight: 600;
+}
+
+/* =========================
+   Booking Cards
+========================= */
+
+.bookings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.booking-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.booking-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.booking-card h3 {
+  color: #111827;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* =========================
+   Status
+========================= */
+
+.booking-status {
+  background: #f3f4f6;
+  color: #374151;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================
+   Details
+========================= */
+
+.booking-details {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 14px;
+  margin-bottom: 18px;
+}
+
+.booking-details p {
+  color: #4b5563;
+  margin: 9px 0;
+  line-height: 1.5;
+}
+
+.booking-details strong {
+  color: #1f2937;
+}
+
+/* =========================
+   Button
+========================= */
+
+.booking-card button {
+  background: #1f2937;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.booking-card button:hover {
+  background: #111827;
+}
+
+/* =========================
+   Empty State
+========================= */
+
+.no-bookings {
+  color: #6b7280;
+  padding: 12px 0;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 800px) {
+  .bookings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .booking-card-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .booking-card button {
+    width: 100%;
+  }
+}

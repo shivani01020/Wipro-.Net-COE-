@@ -1,0 +1,135 @@
+.my-bookings-container {
+  width: 100%;
+}
+
+.my-bookings-container h2 {
+  color: #111827;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+/* =========================
+   Message
+========================= */
+
+.my-bookings-message {
+  background: #ecfdf5;
+  color: #065f46;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 22px;
+  font-weight: 600;
+}
+
+/* =========================
+   Booking Grid
+========================= */
+
+.my-bookings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* =========================
+   Booking Card
+========================= */
+
+.my-booking-card {
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.my-booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.my-booking-header h3 {
+  color: #111827;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* =========================
+   Status
+========================= */
+
+.my-booking-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: #e5e7eb;
+  color: #374151;
+}
+
+/* =========================
+   Details
+========================= */
+
+.my-booking-details {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 14px;
+  margin-bottom: 18px;
+}
+
+.my-booking-details p {
+  color: #4b5563;
+  margin: 9px 0;
+}
+
+.my-booking-details strong {
+  color: #1f2937;
+}
+
+/* =========================
+   Button
+========================= */
+
+.my-booking-card button {
+  background: #1f2937;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.my-booking-card button:hover {
+  background: #111827;
+}
+
+/* =========================
+   Empty State
+========================= */
+
+.no-bookings {
+  color: #6b7280;
+  padding: 10px 0;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 800px) {
+  .my-bookings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .my-booking-header {
+    flex-direction: column;
+  }
+
+  .my-booking-card button {
+    width: 100%;
+  }
+}

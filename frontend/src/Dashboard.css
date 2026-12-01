@@ -1,0 +1,208 @@
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 32px;
+  color: #1f2937;
+}
+
+/* =========================
+   Headings
+========================= */
+
+.dashboard h1,
+.dashboard h2,
+.dashboard h3 {
+  color: #111827;
+  font-weight: 700;
+}
+
+.dashboard h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.dashboard h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.dashboard h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+/* =========================
+   Header
+========================= */
+
+.dashboard-header {
+  background: #ffffff;
+  padding: 28px 30px;
+  border-radius: 16px;
+  margin-bottom: 28px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-header h2 {
+  margin-top: 8px;
+  margin-bottom: 14px;
+}
+
+.dashboard-header p {
+  margin: 6px 0;
+  color: #4b5563;
+}
+
+/* =========================
+   Sections
+========================= */
+
+.dashboard-section {
+  background: #ffffff;
+  padding: 28px 30px;
+  border-radius: 16px;
+  margin-bottom: 28px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================
+   Summary Cards
+========================= */
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.summary-card {
+  background: #f8fafc;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  min-height: 105px;
+}
+
+.summary-card h3 {
+  color: #374151;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.summary-card p {
+  color: #111827;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* =========================
+   Reports
+========================= */
+
+.reports-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.report-card {
+  background: #f8fafc;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.report-card h3 {
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.report-card p {
+  margin: 9px 0;
+  color: #4b5563;
+}
+
+.report-card strong {
+  color: #1f2937;
+}
+
+/* =========================
+   Messages
+========================= */
+
+.dashboard-message {
+  background: #ecfdf5;
+  color: #065f46;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.dashboard button {
+  background: #1f2937;
+  color: #ffffff;
+  transition: 0.2s ease;
+}
+
+.dashboard button:hover {
+  background: #111827;
+}
+
+/* =========================
+   Logout
+========================= */
+
+.logout-section {
+  text-align: center;
+  padding: 10px 0 30px;
+}
+
+.logout-button {
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 900px) {
+  .summary-grid,
+  .reports-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 24px 16px;
+  }
+
+  .dashboard-section,
+  .dashboard-header {
+    padding: 22px 18px;
+  }
+
+  .summary-grid,
+  .reports-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard h1 {
+    font-size: 26px;
+  }
+
+  .dashboard h2 {
+    font-size: 21px;
+  }
+}
